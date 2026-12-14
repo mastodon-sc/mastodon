@@ -251,6 +251,7 @@
 
 	<properties>
 		<package-name>org.mastodon</package-name>
+		<scijava.jvm.version>21</scijava.jvm.version>
 
 		<license.licenseName>bsd_2</license.licenseName>
 		<license.projectName>Mastodon</license.projectName>
